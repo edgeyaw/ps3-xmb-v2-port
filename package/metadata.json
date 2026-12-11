@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "local.ps3xmbv2port",
+        "Name": "PS3 XMB V2 (port)",
+        "Description": "Personal port of the PS3 XMB V2 Wallpaper Engine scene",
+        "License": "Personal use only",
+        "Version": "1.0"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell"
+}
